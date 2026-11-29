@@ -1,0 +1,168 @@
+!doctype html>
+
+<html lang="bn">  
+<head>  
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">  
+<meta name="description" content="Bengal Rise — Cox's Bazar bike and flat rental">  
+<meta name="theme-color" content="#123047">  
+<title>Bengal Rise | Bike & Flat Rental</title>  
+<style>  
+:root{--navy:#123047;--blue:#176b87;--ink:#1d2935;--muted:#657482;--paper:#f5f8fa;--line:#e1e9ed}  
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}header{background:white;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:4}.nav{max-width:1120px;margin:auto;padding:13px 20px;display:flex;justify-content:space-between;align-items:center;gap:15px}.logo{font-size:1.35rem;font-weight:850;color:var(--navy)}.logo span{color:var(--blue)}nav{display:flex;gap:18px;flex-wrap:wrap}nav a{text-decoration:none;color:#405361;font-size:.94rem}.btn{border:0;border-radius:9px;padding:11px 16px;background:var(--blue);color:white;font-weight:700;cursor:pointer;text-decoration:none;display:inline-block}.btn.light{background:white;color:var(--navy);border:1px solid var(--line)}.btn.dark{background:var(--navy)}.hero{background:linear-gradient(110deg,#102e43ed,#176b87b8),url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1800&q=85') center/cover;color:white}.hero-inner,.wrap,.foot{max-width:1120px;margin:auto;padding-left:20px;padding-right:20px}.hero-inner{padding-top:78px;padding-bottom:76px}.eyebrow{color:#f5c66c;font-weight:750;letter-spacing:1.3px}.hero h1{font-size:clamp(2.2rem,5vw,4rem);line-height:1.1;max-width:720px;margin:13px 0}.hero p{max-width:630px;color:#e3eef2;font-size:1.1rem}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:23px}.wrap{padding-top:48px;padding-bottom:48px}.head{margin-bottom:22px}.head h2{color:var(--navy);font-size:2rem;margin:0 0 5px}.head p{margin:0;color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card,.panel{background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden;box-shadow:0 6px 22px #17384a0a}.card img{width:100%;height:210px;object-fit:cover}.cardbody{padding:17px}.card h3{margin:0;color:var(--navy)}.muted{color:var(--muted)}.price{font-weight:800;color:var(--blue);margin:7px 0}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.feature{background:white;border:1px solid var(--line);padding:18px;border-radius:12px}.feature b{display:block;color:var(--navy)}.booking{background:#eaf3f5}.panel{padding:22px;max-width:850px}.tabs{display:flex;gap:8px;margin-bottom:18px}.tab{border:1px solid #d5e0e5;border-radius:8px;padding:9px 14px;background:white;color:var(--navy);font-weight:700;cursor:pointer}.tab.active{background:var(--navy);color:white}.grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}.field label{display:block;font-weight:650;font-size:.9rem;margin-bottom:5px}.field input,.field select,.field textarea{width:100%;border:1px solid #cbd8de;border-radius:8px;padding:11px;font:inherit;background:white}.full{grid-column:1/-1}.notice{display:none;background:#e7f6ed;color:#14552e;padding:13px;border-radius:9px;margin-top:13px}.admin{background:#fff;border-top:1px solid var(--line)}.admin-tools{display:flex;gap:9px;flex-wrap:wrap;margin:15px 0}.admin-list{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.admin-item{border:1px solid var(--line);padding:12px;border-radius:10px;display:flex;justify-content:space-between;gap:10px;align-items:center}.small{font-size:.85rem}.hidden{display:none!important}footer{background:var(--navy);color:#dce8ed}.foot{padding-top:26px;padding-bottom:26px;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}footer small{color:#b4c7cf}.admin-link{color:#b4c7cf;text-decoration:underline;cursor:pointer;font-size:.85rem}  
+@media(max-width:700px){nav{display:none}.cards,.features,.grid,.admin-list{grid-template-columns:1fr}.hero-inner{padding-top:58px;padding-bottom:58px}.card img{height:185px}}  
+</style>  
+</head>  
+<body>  
+<header><div class="nav"><a class="logo" href="#">BENGAL <span>RISE</span></a><nav><a href="#services">সার্ভিস</a><a href="#booking">বুকিং</a><a href="#contact">যোগাযোগ</a></nav><a class="btn" href="#booking">বুকিং করুন</a></div></header>  
+<main>  
+<section class="hero"><div class="hero-inner"><div class="eyebrow">COX'S BAZAR · BIKE & FLAT RENTAL</div><h1>আপনার ভ্রমণ, আপনার মতো করে।</h1><p>কক্সবাজারে ঘোরার জন্য বাইক এবং থাকার জন্য ফ্ল্যাট—দুটিই এক জায়গায় খুঁজুন। পছন্দের সার্ভিস বেছে বুকিং অনুরোধ পাঠান।</p><div class="actions"><a class="btn" href="#booking">এখনই বুকিং দিন</a><a class="btn light" href="#services">সার্ভিস দেখুন</a></div></div></section>  
+<section class="wrap" id="services"><div class="head"><h2>আমাদের সার্ভিস</h2><p id="listingStatus">বাইক ও ফ্ল্যাটের তালিকা লোড হচ্ছে…</p></div><div class="cards" id="publicListings">  
+<article class="card"><img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&w=1000&q=85" alt="Motorbike"><div class="cardbody"><h3>Rent a Bike</h3><p class="muted">আপনার পছন্দের বাইক বেছে নিন।</p></div></article>  
+<article class="card"><img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85" alt="Flat"><div class="cardbody"><h3>Rent a Flat</h3><p class="muted">পরিবার বা বন্ধুদের জন্য থাকার জায়গা খুঁজুন।</p></div></article></div></section>  
+<section class="wrap"><div class="head"><h2>কেন Bengal Rise?</h2><p>সহজ যোগাযোগ, পরিষ্কার তথ্য এবং সুবিধাজনক বুকিং।</p></div><div class="features"><div class="feature"><b>সহজ বুকিং</b><span class="muted">কয়েকটি তথ্য দিয়েই বুকিং অনুরোধ পাঠান।</span></div><div class="feature"><b>দুই সার্ভিস একসাথে</b><span class="muted">বাইক ও ফ্ল্যাট একই ওয়েবসাইটে।</span></div><div class="feature"><b>সরাসরি WhatsApp</b><span class="muted">বুকিংয়ের তথ্য সরাসরি আমাদের কাছে পাঠান।</span></div></div></section>  
+<section class="booking" id="booking"><div class="wrap"><div class="head"><h2>অনলাইন বুকিং</h2><p>ফর্ম পূরণ করে WhatsApp-এ বুকিং অনুরোধ পাঠান। বুকিং নিশ্চিত হলে আমরা যোগাযোগ করব।</p></div><div class="panel"><div class="tabs"><button class="tab active" type="button" data-kind="bike">বাইক বুকিং</button><button class="tab" type="button" data-kind="flat">ফ্ল্যাট বুকিং</button></div><form id="bookingForm"><input type="hidden" id="kind" value="bike"><div class="grid">  
+<div class="field"><label for="fullname">আপনার নাম *</label><input id="fullname" required placeholder="পূর্ণ নাম"></div>  
+<div class="field"><label for="phone">মোবাইল নম্বর *</label><input id="phone" required inputmode="tel" placeholder="01XXXXXXXXX"></div>  
+<div class="field"><label id="itemLabel" for="item">বাইকের মডেল / পছন্দ</label><input id="item" placeholder="যেমন: Yamaha FZ"></div>  
+<div class="field"><label for="start">শুরুর তারিখ *</label><input id="start" type="date" required></div>  
+<div class="field"><label for="end">শেষের তারিখ *</label><input id="end" type="date" required></div>  
+<div class="field"><label id="countLabel" for="guests">কতটি বাইক?</label><select id="guests"><option>১</option><option>২</option><option>৩</option><option>৪</option></select></div>  
+<div class="field full"><label for="notes">অতিরিক্ত তথ্য</label><textarea id="notes" rows="3" placeholder="লোকেশন, ফ্ল্যাটের প্রয়োজন, বিশেষ অনুরোধ ইত্যাদি"></textarea></div>  
+<div class="field full"><button class="btn" type="submit">WhatsApp-এ বুকিং পাঠান</button><p class="muted small">বুকিং অনুরোধ পাঠানোর পর ফোনে/WhatsApp-এ নিশ্চিতকরণ নিতে হবে।</p><div class="notice" id="notice"></div></div>  
+</div></form></div></div></section>  
+<section class="admin" id="admin"><div class="wrap"><div class="head"><h2>অ্যাডমিন প্যানেল</h2><p>শুধু অনুমোদিত Bengal Rise অ্যাডমিন প্রবেশ করতে পারবেন।</p></div>  
+<div class="panel" id="adminLoginPanel"><h3>Admin Login</h3><form id="loginForm"><div class="grid"><div class="field"><label for="adminEmail">ইমেইল</label><input id="adminEmail" type="email" required autocomplete="username" placeholder="Admin email"></div><div class="field"><label for="adminPassword">পাসওয়ার্ড</label><input id="adminPassword" type="password" required autocomplete="current-password" placeholder="আপনার পাসওয়ার্ড"></div><div class="field full"><button class="btn" type="submit" id="loginBtn">লগইন করুন</button><p id="loginMessage" class="muted small" role="status"></p></div></div></form></div>  
+<div class="panel hidden" id="adminDashboard"><div style="display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap"><div><h3>স্বাগতম, Admin</h3><p class="muted small" id="adminIdentity"></p></div><button class="btn light" type="button" id="logoutBtn">লগআউট</button></div>  
+<hr style="border:0;border-top:1px solid var(--line);margin:20px 0"><h3>বাইক / ফ্ল্যাট যোগ বা সম্পাদনা</h3><form id="listingForm"><input type="hidden" id="listingId"><div class="grid"><div class="field"><label for="listingTitle">নাম *</label><input id="listingTitle" required placeholder="যেমন: Yamaha FZ"></div><div class="field"><label for="listingCategory">ধরন *</label><select id="listingCategory"><option value="bike">বাইক</option><option value="flat">ফ্ল্যাট</option></select></div><div class="field"><label for="listingPrice">ভাড়া (টাকা) *</label><input id="listingPrice" type="number" min="0" step="0.01" required></div><div class="field"><label for="listingUnit">ভাড়ার একক</label><input id="listingUnit" value="প্রতি দিন" placeholder="প্রতি দিন / প্রতি রাত"></div><div class="field"><label for="listingLocation">লোকেশন</label><input id="listingLocation" placeholder="যেমন: সুগন্ধা পয়েন্ট"></div><div class="field"><label for="listingImage">ছবির URL</label><input id="listingImage" type="url" placeholder="https://..."></div><div class="field full"><label for="listingDescription">বর্ণনা</label><textarea id="listingDescription" rows="2"></textarea></div><div class="field full"><label><input id="listingActive" type="checkbox" checked style="width:auto"> ওয়েবসাইটে দেখাবেন</label></div><div class="field full"><button class="btn" type="submit" id="saveListingBtn">তালিকা সংরক্ষণ করুন</button> <button class="btn light" type="button" id="resetListingBtn">নতুন ফর্ম</button><p id="listingMessage" class="muted small" role="status"></p></div></div></form>  
+<h3 style="margin-top:24px">আপনার তালিকা</h3><div id="adminListings" class="admin-list"></div>  
+<hr style="border:0;border-top:1px solid var(--line);margin:20px 0"><h3>গ্রাহকের বুকিং</h3><div id="adminBookings" class="admin-list"></div><p id="bookingAdminMessage" class="muted small" role="status"></p></div></div></section>  
+</main>  
+<footer id="contact"><div class="foot"><div><b>BENGAL RISE</b><br><small>Bike & Flat Rental · Cox's Bazar, Bangladesh</small></div><div><b>যোগাযোগ</b><br><small>WhatsApp: 01317663370<br><a href="https://wa.me/8801317663370" style="color:#fff">WhatsApp-এ যোগাযোগ করুন</a></small></div><div><small>© <span id="year"></span> Bengal Rise</small><br><a class="admin-link" href="#admin">Admin</a></div></div></footer>  
+<script type="module">  
+import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';  
+const SUPABASE_URL = 'https://wqgxdkkbegvkfyluulro.supabase.co';  
+const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_SzzyQ0wGi7zsZcr7P8pdIw_SmnlDMLJ';  
+const supabase = createClient(SUPABASE_URL, SUPABASE_PUBLISHABLE_KEY);  
+const WA = '8801317663370';  
+const $ = id => document.getElementById(id);  
+let selectedListingId = null;  
+const tabs = document.querySelectorAll('.tab');  
+const kind = $('kind'), itemLabel = $('itemLabel'), countLabel = $('countLabel'), guests = $('guests'), item = $('item');  tabs.forEach(t => t.addEventListener('click', () => {
+tabs.forEach(x => x.classList.remove('active')); t.classList.add('active');
+kind.value = t.dataset.kind; selectedListingId = null;
+const flat = kind.value === 'flat';
+itemLabel.textContent = flat ? 'ফ্ল্যাট / লোকেশন পছন্দ' : 'বাইকের মডেল / পছন্দ';
+item.placeholder = flat ? 'যেমন: ২ বেডরুম, কলাতলী' : 'যেমন: Yamaha FZ';
+countLabel.textContent = flat ? 'কতজন থাকবেন?' : 'কতটি বাইক?';
+guests.innerHTML = flat ? '<option>১–২ জন</option><option>৩–৪ জন</option><option>৫–৬ জন</option><option>৭+ জন</option>' : '<option>১</option><option>২</option><option>৩</option><option>৪</option>';
+}));
+
+async function loadListings() {
+const status = $('listingStatus'), box = $('publicListings');
+try {
+const { data, error } = await supabase.from('listings').select('id,title,category,description,price,price_unit,location,image_url').eq('is_active', true).order('created_at', {ascending:false});
+if (error) throw error;
+box.replaceChildren();
+if (!data?.length) { status.textContent = 'তালিকা এখনো যোগ করা হয়নি।'; return; }
+data.forEach(row => {
+const card = document.createElement('article'); card.className = 'card';
+if (row.image_url) { const img = document.createElement('img'); img.src = row.image_url; img.alt = row.title; img.loading = 'lazy'; card.append(img); }
+const body = document.createElement('div'); body.className = 'cardbody';
+const title = document.createElement('h3'); title.textContent = row.title;
+const desc = document.createElement('p'); desc.className = 'muted'; desc.textContent = [row.description,row.location].filter(Boolean).join(' · ');
+const price = document.createElement('p'); price.className = 'price'; price.textContent = ৳${row.price} / ${row.price_unit || 'দিন'};
+const book = document.createElement('button'); book.className = 'btn'; book.type = 'button'; book.textContent = 'এটি বুক করুন';
+book.addEventListener('click', () => {
+document.querySelectorAll('.tab').forEach(x => x.classList.toggle('active', x.dataset.kind === row.category));
+kind.value = row.category; selectedListingId = row.id; item.value = row.title;
+const flat = row.category === 'flat'; itemLabel.textContent = flat ? 'ফ্ল্যাট / লোকেশন পছন্দ' : 'বাইকের মডেল / পছন্দ';
+countLabel.textContent = flat ? 'কতজন থাকবেন?' : 'কতটি বাইক?';
+$('booking').scrollIntoView({behavior:'smooth'});
+});
+body.append(title,desc,price,book); card.append(body); box.append(card);
+});
+status.textContent = ${data.length}টি বাইক/ফ্ল্যাট পাওয়া গেছে।;
+} catch (err) { console.error(err); status.textContent = 'তালিকা লোড করা যায়নি। Supabase সংযোগ বা RLS policy পরীক্ষা করুন।'; }
+}
+
+$('bookingForm').addEventListener('submit', async e => {
+e.preventDefault();
+const start=$('start').value, end=$('end').value;
+if (end < start) { alert('শেষের তারিখ শুরুর তারিখের আগে হতে পারে না।'); return; }
+const fullName=$('fullname').value.trim(), phone=$('phone').value.trim();
+const extra=পছন্দ: ${item.value || 'জানানো হয়নি'}; পরিমাণ/অতিথি: ${guests.value}; অতিরিক্ত তথ্য: ${$('notes').value || 'নেই'};
+const booking={listing_id:selectedListingId,customer_name:fullName,phone,booking_type:kind.value,start_date:start,end_date:end,message:extra,status:'pending'};
+const submit=$('bookingForm').querySelector('button[type="submit"]'); submit.disabled=true; submit.textContent='বুকিং সেভ হচ্ছে…';
+let saved=false;
+try { const {error}=await supabase.from('bookings').insert(booking); if(error) throw error; saved=true; }
+catch(err) { console.error('Booking save failed:',err); }
+const msg=Bengal Rise Booking Request\nসার্ভিস: ${kind.value==='bike'?'বাইক':'ফ্ল্যাট'}\nনাম: ${fullName}\nমোবাইল: ${phone}\n${extra}\nতারিখ: ${start} থেকে ${end}\nডাটাবেজে সেভ: ${saved?'হ্যাঁ':'না—অনুগ্রহ করে WhatsApp-এ যোগাযোগ করুন'};
+$('notice').style.display='block'; $('notice').textContent=saved?'বুকিং অনুরোধ ডাটাবেজে সেভ হয়েছে। WhatsApp-এ Send চাপ দিয়ে আমাদের জানান।':'ডাটাবেজে সেভ হয়নি। WhatsApp-এ অনুরোধ পাঠাতে পারেন।';
+window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank');
+submit.disabled=false; submit.textContent='WhatsApp-এ বুকিং পাঠান';
+});
+
+function showAdmin(session) {
+$('adminLoginPanel').classList.toggle('hidden',!!session);
+$('adminDashboard').classList.toggle('hidden',!session);
+if(session){ $('adminIdentity').textContent=session.user.email || 'Admin'; loadAdminData(); }
+}
+$('loginForm').addEventListener('submit', async e => {
+e.preventDefault(); const btn=$('loginBtn'); btn.disabled=true; btn.textContent='লগইন হচ্ছে…'; $('loginMessage').textContent='';
+const {data,error}=await supabase.auth.signInWithPassword({email:$('adminEmail').value.trim(),password:$('adminPassword').value});
+btn.disabled=false; btn.textContent='লগইন করুন';
+if(error){ $('loginMessage').textContent='লগইন হয়নি: ইমেইল/পাসওয়ার্ড পরীক্ষা করুন।'; return; }
+const {data:allowed,error:checkError}=await supabase.rpc('is_admin');
+if(checkError || allowed !== true){ await supabase.auth.signOut(); $('loginMessage').textContent='এই অ্যাকাউন্টের Admin অনুমতি নেই।'; return; }
+$('adminPassword').value=''; showAdmin(data.session);
+});
+$('logoutBtn').addEventListener('click', async()=>{await supabase.auth.signOut();showAdmin(null);});
+supabase.auth.onAuthStateChange(async (_event,session)=>{
+if(!session){showAdmin(null);return;}
+const {data:allowed,error}=await supabase.rpc('is_admin');
+if(error || allowed!==true){await supabase.auth.signOut();showAdmin(null);return;}
+showAdmin(session);
+});
+
+function resetListingForm(){ $('listingForm').reset(); $('listingId').value=''; $('listingUnit').value='প্রতি দিন'; $('listingActive').checked=true; $('saveListingBtn').textContent='তালিকা সংরক্ষণ করুন'; }
+$('resetListingBtn').addEventListener('click',resetListingForm);
+$('listingForm').addEventListener('submit',async e=>{
+e.preventDefault(); const id=$('listingId').value;
+const payload={title:$('listingTitle').value.trim(),category:$('listingCategory').value,price:Number($('listingPrice').value),price_unit:$('listingUnit').value.trim()||'দিন',location:$('listingLocation').value.trim()||null,image_url:$('listingImage').value.trim()||null,description:$('listingDescription').value.trim()||null,is_active:$('listingActive').checked};
+const q=id?supabase.from('listings').update(payload).eq('id',id):supabase.from('listings').insert(payload);
+const {error}=await q; $('listingMessage').textContent=error?'সংরক্ষণ হয়নি: '+error.message:'সফলভাবে সংরক্ষণ হয়েছে।';
+if(!error){resetListingForm();await loadAdminListings();await loadListings();}
+});
+async function loadAdminListings(){
+const box=$('adminListings'); box.replaceChildren();
+const {data,error}=await supabase.from('listings').select('*').order('created_at',{ascending:false});
+if(error){box.textContent='তালিকা লোড হয়নি: '+error.message;return;}
+(data||[]).forEach(row=>{
+const wrap=document.createElement('div');wrap.className='admin-item';const info=document.createElement('div');
+const name=document.createElement('b');name.textContent=row.title;const meta=document.createElement('div');meta.className='small muted';meta.textContent=${row.category==='bike'?'বাইক':'ফ্ল্যাট'} · ৳${row.price}/${row.price_unit} · ${row.is_active?'সক্রিয়':'লুকানো'};info.append(name,meta);
+const actions=document.createElement('div');actions.style.display='flex';actions.style.gap='6px';
+const edit=document.createElement('button');edit.className='btn light';edit.type='button';edit.textContent='Edit';edit.addEventListener('click',()=>{$('listingId').value=row.id;$('listingTitle').value=row.title;$('listingCategory').value=row.category;$('listingPrice').value=row.price;$('listingUnit').value=row.price_unit||'দিন';$('listingLocation').value=row.location||'';$('listingImage').value=row.image_url||'';$('listingDescription').value=row.description||'';$('listingActive').checked=row.is_active;$('saveListingBtn').textContent='পরিবর্তন সংরক্ষণ';$('listingForm').scrollIntoView({behavior:'smooth'});});
+const del=document.createElement('button');del.className='btn light';del.type='button';del.textContent='Delete';del.addEventListener('click',async()=>{if(!confirm('এই তালিকাটি মুছে ফেলবেন?'))return;const {error}=await supabase.from('listings').delete().eq('id',row.id);if(error)alert('মুছতে সমস্যা: '+error.message);else{await loadAdminListings();await loadListings();}});
+actions.append(edit,del);wrap.append(info,actions);box.append(wrap);
+});
+}
+async function loadAdminBookings(){
+const box=$('adminBookings');box.replaceChildren();
+const {data,error}=await supabase.from('bookings').select('id,customer_name,phone,booking_type,start_date,end_date,message,status,created_at').order('created_at',{ascending:false});
+if(error){box.textContent='বুকিং লোড হয়নি: '+error.message;return;}
+if(!data?.length){box.textContent='এখনো কোনো বুকিং আসেনি।';return;}
+data.forEach(row=>{
+const wrap=document.createElement('div');wrap.className='admin-item';wrap.style.alignItems='flex-start';
+const info=document.createElement('div');const name=document.createElement('b');name.textContent=row.customer_name+' · '+row.phone;
+const detail=document.createElement('div');detail.className='small muted';detail.textContent=${row.booking_type==='bike'?'বাইক':'ফ্ল্যাট'} · ${row.start_date||''} থেকে ${row.end_date||''} · ${row.message||''};
+const status=document.createElement('select');['pending','confirmed','cancelled'].forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=v==='pending'?'Pending':v==='confirmed'?'Confirmed':'Cancelled';status.append(o);});status.value=row.status;
+const save=document.createElement('button');save.className='btn light';save.type='button';save.textContent='আপডেট';save.addEventListener('click',async()=>{const {error}=await supabase.from('bookings').update({status:status.value}).eq('id',row.id);$('bookingAdminMessage').textContent=error?'আপডেট হয়নি: '+error.message:'বুকিং স্ট্যাটাস আপডেট হয়েছে।';});
+info.append(name,detail);const actions=document.createElement('div');actions.style.display='flex';actions.style.flexDirection='column';actions.style.gap='6px';actions.append(status,save);wrap.append(info,actions);box.append(wrap);
+});
+}
+async function loadAdminData(){await Promise.all([loadAdminListings(),loadAdminBookings()]);}
+$('year').textContent=new Date().getFullYear();
+loadListings();
+const {data:{session}}=await supabase.auth.getSession();
+if(session){const {data:ok,error}=await supabase.rpc('is_admin');if(!error&&ok===true)showAdmin(session);else{await supabase.auth.signOut();showAdmin(null);}}
+</script></body></html>
